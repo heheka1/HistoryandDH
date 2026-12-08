@@ -1,8 +1,12 @@
 module.exports = function (eleventyConfig){
-    return{
-        dir: {
+     eleventyConfig.addPassthroughCopy("_src/_includes/");
+     eleventyConfig.addPassthroughCopy("./_src/css/");
+
+     return{
+         dir: {
             input: "_src",
             output: "_site"
         },
-      };
+    };
 };
+
